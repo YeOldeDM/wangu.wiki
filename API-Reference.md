@@ -11,6 +11,7 @@
 -[[bank|API-bank]]  
 -[[population|API-population]]  
 -[[combat|API-combat]] (sub-modules: [[map_cell|API-map_cell]] )  
--[[construction|API-construction]] (sub-modules: [[building|API-building]] ) 
+-[[construction|API-construction]] (sub-modules: [[building|API-building]] )  
+-[[news|API-news]]  
 
 
