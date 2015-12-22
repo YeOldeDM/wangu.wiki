@@ -5,13 +5,19 @@
 -[[random|API-random]]  
 
 **MAIN MODULE**  
--[[main|API-main]] (sub-modules: [[system|API-system]] )    
+-[[main|API-main]]    
++-[[system|API-system]] 
 
 **GAME MODULES**  
 -[[bank|API-bank]]  
 -[[population|API-population]]  
--[[combat|API-combat]] (sub-modules: [[map_cell|API-map_cell]] )  
--[[construction|API-construction]] (sub-modules: [[building|API-building]] )  
+-[[combat|API-combat]]  
++-[[army|API-army]]  
++-[[mob|API-mob]]  
++-[[map|API-map]]  
+++-[[map_cell|API-map_cell]]  
+-[[construction|API-construction]]  
++-[[building|API-building]]  
 -[[news|API-news]]  
 
 
